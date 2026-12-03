@@ -1,3 +1,5 @@
+<img src="metadata/android/en-US/images/icon.png" alt="auraninja app icon" align="right" width="96">
+
 # auraninja
 
 [![Release](https://img.shields.io/github/v/release/Giuig/auraninja)](https://github.com/Giuig/auraninja/releases/latest)
@@ -6,6 +8,17 @@
 
 Ambient sound and focus app built with Flutter. Mix nature sounds, binaural beats, white noise, and internet radio stations to create your perfect sound environment.
 
+
+<br clear="all">
+
+## Screenshots
+
+<p align="center">
+<img src="metadata/android/en-US/images/phoneScreenshots/01_sounds.png" alt="Mix sounds, volume each" title="Mix sounds, volume each" width="200">
+<img src="metadata/android/en-US/images/phoneScreenshots/02_mixes.png" alt="Save and share mixes" title="Save and share mixes" width="200">
+<img src="metadata/android/en-US/images/phoneScreenshots/03_binaural.png" alt="Binaural beats" title="Binaural beats" width="200">
+<img src="metadata/android/en-US/images/phoneScreenshots/05_visualizer.png" alt="Ten visualizers" title="Ten visualizers" width="200">
+</p>
 
 ## Features
 
@@ -25,7 +38,7 @@ Ambient sound and focus app built with Flutter. Mix nature sounds, binaural beat
 
 ## Try it Online
 
-**[Launch auraninja](https://giuig.github.io/auraninja/)**
+[![Launch auraninja](https://img.shields.io/badge/Launch%20auraninja-3D7A3F?style=for-the-badge&logo=pwa)](https://giuig.github.io/auraninja/)
 
 
 ## Download

@@ -29,3 +29,26 @@ features:
 kofi_url: https://ko-fi.com/giuig
 kofi_description: "I make FOSS apps in my free time, a coffee would help me keep them going!"
 izzyondroid: true
+
+# App icon, floated right of the title in the README.
+icon: metadata/android/en-US/images/icon.png
+
+# The deployed web build registers flutter_service_worker.js and links a
+# standalone manifest, so the launch button may carry the PWA mark.
+pwa: true
+
+# The same files the IzzyOnDroid listing uses — the README adds no image files.
+# Four of the six are shown: 04_radio reads almost the same as 01_sounds at this
+# size, and 06_fullscreen is mostly black, so both are left to the store listing.
+# At width 200 all four sit on one row in GitHub's widest README column (838px)
+# and stay exactly 200px wide down to a 310px mobile column.
+screenshot_width: 200
+screenshots:
+  - file: metadata/android/en-US/images/phoneScreenshots/01_sounds.png
+    caption: "Mix sounds, volume each"
+  - file: metadata/android/en-US/images/phoneScreenshots/02_mixes.png
+    caption: "Save and share mixes"
+  - file: metadata/android/en-US/images/phoneScreenshots/03_binaural.png
+    caption: "Binaural beats"
+  - file: metadata/android/en-US/images/phoneScreenshots/05_visualizer.png
+    caption: "Ten visualizers"
