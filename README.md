@@ -24,7 +24,7 @@ Ambient sound and focus app built with Flutter. Mix nature sounds, binaural beat
 
 - **Nature Sounds** — rain, forest, fire, ocean, and more, mixable simultaneously
 - **Binaural Beats** — focus, relaxation, and sleep frequencies
-- **White / Brown / Pink Noise** — classic noise profiles for concentration
+- **White / Brown / Pink / Green Noise** — classic noise profiles for concentration
 - **Internet Radio** — search and add any station via the Radio Browser directory
 - **Custom Stations** — add radio streams by URL or search by name
 - **Station Logos** — automatic artwork fetched from Radio Browser

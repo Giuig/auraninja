@@ -15,7 +15,7 @@ build_commands: |
 features:
   - "**Nature Sounds** — rain, forest, fire, ocean, and more, mixable simultaneously"
   - "**Binaural Beats** — focus, relaxation, and sleep frequencies"
-  - "**White / Brown / Pink Noise** — classic noise profiles for concentration"
+  - "**White / Brown / Pink / Green Noise** — classic noise profiles for concentration"
   - "**Internet Radio** — search and add any station via the Radio Browser directory"
   - "**Custom Stations** — add radio streams by URL or search by name"
   - "**Station Logos** — automatic artwork fetched from Radio Browser"
@@ -33,8 +33,9 @@ izzyondroid: true
 # App icon, floated right of the title in the README.
 icon: metadata/android/en-US/images/icon.png
 
-# The deployed web build registers flutter_service_worker.js and links a
-# standalone manifest, so the launch button may carry the PWA mark.
+# The launch button carries the PWA mark. Measured 2026-12-04: the deployed
+# build fires beforeinstallprompt with platforms ["web"], so Chrome offers to
+# install it. See generate_readme.py for why no service worker is involved.
 pwa: true
 
 # The same files the IzzyOnDroid listing uses — the README adds no image files.
