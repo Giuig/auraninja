@@ -1,6 +1,6 @@
 // Store screenshots: stages realistic content and walks through six screens.
 //
-// Run by scripts/ci/store_screenshots.sh (workflow store_screenshots.yml) in a
+// Run by ninja_material's shared capture script (shim store_screenshots.yml) in a
 // PROFILE build, on an emulator in SystemUI demo mode. Profile, not debug: no
 // debug banner, no layout-overflow stripes, and the release station list (a
 // debug build swaps the built-in radio stations for test streams).
