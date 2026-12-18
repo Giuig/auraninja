@@ -167,7 +167,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get vizInkDiffusion => 'Difusión de Tinta';
 
   @override
-  String get vizFireflySwarm => 'Firefly Swarm';
+  String get vizFireflySwarm => 'Enjambre de Luciérnagas';
 
   @override
   String get playingSounds => 'Reproduciendo sonidos';
@@ -399,20 +399,20 @@ class AppLocalizationsEs extends AppLocalizations {
   String get newMix => 'Nueva mezcla';
 
   @override
-  String get copyFailed => 'Couldn\'t copy to the clipboard';
+  String get copyFailed => 'No se pudo copiar al portapapeles';
 
   @override
   String get copyManually =>
-      'Couldn\'t copy automatically. Select the text below and copy it by hand.';
+      'No se pudo copiar automáticamente. Selecciona el texto de abajo y cópialo a mano.';
 
   @override
-  String get close => 'Close';
+  String get close => 'Cerrar';
 
   @override
-  String get shareMixPrompt => 'Copy this code and send it to anyone.';
+  String get shareMixPrompt => 'Copia este código y envíaselo a quien quieras.';
 
   @override
-  String get nowPlaying => 'Now playing';
+  String get nowPlaying => 'Reproduciendo ahora';
 
   @override
   String mixImported(String name) {
@@ -420,39 +420,39 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get stationAddedTooltip => 'Added';
+  String get stationAddedTooltip => 'Añadida';
 
   @override
   String stationAdded(String name) {
-    return 'Added \"$name\"';
+    return 'Se añadió "$name"';
   }
 
   @override
-  String get done => 'Done';
+  String get done => 'Listo';
 
   @override
-  String get reorder => 'Reorder';
+  String get reorder => 'Reordenar';
 
   @override
-  String get dragToReorder => 'Drag to reorder';
+  String get dragToReorder => 'Arrastra para reordenar';
 
   @override
   String reorderSection(String section) {
-    return 'Reorder $section';
+    return 'Reordenar $section';
   }
 
   @override
-  String get addToFavorites => 'Add to favorites';
+  String get addToFavorites => 'Añadir a favoritos';
 
   @override
-  String get removeFromFavorites => 'Remove from favorites';
+  String get removeFromFavorites => 'Quitar de favoritos';
 
   @override
-  String get removeStation => 'Remove station';
+  String get removeStation => 'Eliminar emisora';
 
   @override
-  String get resetVolume => 'Reset volume';
+  String get resetVolume => 'Restablecer volumen';
 
   @override
-  String get clearSearch => 'Clear search';
+  String get clearSearch => 'Borrar búsqueda';
 }
