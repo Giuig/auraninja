@@ -409,7 +409,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get close => 'Fermer';
 
   @override
-  String get shareMixPrompt => 'Copiez ce code et envoyez-le à qui vous voulez.';
+  String get shareMixPrompt =>
+      'Copiez ce code et envoyez-le à qui vous voulez.';
 
   @override
   String get nowPlaying => 'En cours de lecture';
@@ -424,7 +425,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String stationAdded(String name) {
-    return '"$name" ajoutée';
+    return '\"$name\" ajoutée';
   }
 
   @override

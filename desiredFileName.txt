@@ -19,46 +19,6 @@
     "clearSearch"
   ],
 
-  "es": [
-    "vizFireflySwarm",
-    "copyFailed",
-    "copyManually",
-    "close",
-    "shareMixPrompt",
-    "nowPlaying",
-    "stationAddedTooltip",
-    "stationAdded",
-    "done",
-    "reorder",
-    "dragToReorder",
-    "reorderSection",
-    "addToFavorites",
-    "removeFromFavorites",
-    "removeStation",
-    "resetVolume",
-    "clearSearch"
-  ],
-
-  "fr": [
-    "vizFireflySwarm",
-    "copyFailed",
-    "copyManually",
-    "close",
-    "shareMixPrompt",
-    "nowPlaying",
-    "stationAddedTooltip",
-    "stationAdded",
-    "done",
-    "reorder",
-    "dragToReorder",
-    "reorderSection",
-    "addToFavorites",
-    "removeFromFavorites",
-    "removeStation",
-    "resetVolume",
-    "clearSearch"
-  ],
-
   "it": [
     "vizFireflySwarm",
     "copyFailed",

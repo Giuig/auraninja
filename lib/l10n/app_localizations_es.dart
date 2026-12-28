@@ -424,7 +424,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String stationAdded(String name) {
-    return 'Se añadió "$name"';
+    return 'Se añadió \"$name\"';
   }
 
   @override
