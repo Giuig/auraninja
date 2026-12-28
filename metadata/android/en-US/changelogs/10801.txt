@@ -1,0 +1,1 @@
+Added the missing French and Spanish translations (favorites, reordering, now playing, copy messages, Firefly Swarm visualizer)
