@@ -157,5 +157,32 @@
         "placeholders": {
             "name": { "type": "String" }
         }
-    }
+    },
+    "vizFireflySwarm": "Essaim de Lucioles",
+    "copyFailed": "Impossible de copier dans le presse-papiers",
+    "copyManually": "La copie automatique a échoué. Sélectionnez le texte ci-dessous et copiez-le manuellement.",
+    "close": "Fermer",
+    "shareMixPrompt": "Copiez ce code et envoyez-le à qui vous voulez.",
+    "nowPlaying": "En cours de lecture",
+    "stationAddedTooltip": "Ajoutée",
+    "stationAdded": "\"{name}\" ajoutée",
+    "@stationAdded": {
+        "placeholders": {
+            "name": { "type": "String" }
+        }
+    },
+    "done": "Terminé",
+    "reorder": "Réorganiser",
+    "dragToReorder": "Faire glisser pour réorganiser",
+    "reorderSection": "Réorganiser {section}",
+    "@reorderSection": {
+        "placeholders": {
+            "section": { "type": "String" }
+        }
+    },
+    "addToFavorites": "Ajouter aux favoris",
+    "removeFromFavorites": "Retirer des favoris",
+    "removeStation": "Supprimer la station",
+    "resetVolume": "Réinitialiser le volume",
+    "clearSearch": "Effacer la recherche"
 }
