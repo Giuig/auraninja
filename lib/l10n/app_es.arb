@@ -157,5 +157,32 @@
         "placeholders": {
             "name": { "type": "String" }
         }
-    }
+    },
+    "vizFireflySwarm": "Enjambre de Luciérnagas",
+    "copyFailed": "No se pudo copiar al portapapeles",
+    "copyManually": "No se pudo copiar automáticamente. Selecciona el texto de abajo y cópialo a mano.",
+    "close": "Cerrar",
+    "shareMixPrompt": "Copia este código y envíaselo a quien quieras.",
+    "nowPlaying": "Reproduciendo ahora",
+    "stationAddedTooltip": "Añadida",
+    "stationAdded": "Se añadió \"{name}\"",
+    "@stationAdded": {
+        "placeholders": {
+            "name": { "type": "String" }
+        }
+    },
+    "done": "Listo",
+    "reorder": "Reordenar",
+    "dragToReorder": "Arrastra para reordenar",
+    "reorderSection": "Reordenar {section}",
+    "@reorderSection": {
+        "placeholders": {
+            "section": { "type": "String" }
+        }
+    },
+    "addToFavorites": "Añadir a favoritos",
+    "removeFromFavorites": "Quitar de favoritos",
+    "removeStation": "Eliminar emisora",
+    "resetVolume": "Restablecer volumen",
+    "clearSearch": "Borrar búsqueda"
 }
